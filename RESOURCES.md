@@ -16,7 +16,7 @@ Key features include:
 [MTUOC-server on GitHub](https://github.com/mtuoc/MTUOC-server)
 
 
-##MTUOC-eval
+##M TUOC-eval
 
 MTUOC-eval is a standalone desktop application for Machine Translation (MT) evaluation and Quality Estimation (QE). It provides an intuitive graphical interface for benchmarking machine translation models and systems using standard rule-based metrics and modern neural models with local GPU acceleration. The tool implements the following metrics:
 
@@ -31,6 +31,10 @@ MTUOC-eval is a standalone desktop application for Machine Translation (MT) eval
 * Evaluation without references (quality estimation):
   * COMET
   * SBERT
+
+[MTUOC-eval on GitHub](https://github.com/mtuoc/MTUOC-eval)
+
+MTUOC-eval has a version developed as a web application: [MTUOC-eval-web](https://github.com/mtuoc/MTUOC-eval-web)
 
 ---
 
