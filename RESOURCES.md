@@ -1,5 +1,3 @@
-# RESOURCES
-
 ## MTUOC
 
 ### MTUOC-server
