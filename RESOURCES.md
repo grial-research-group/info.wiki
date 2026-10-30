@@ -4,8 +4,6 @@ MTUOC is an open-source toolkit comprising programs, scripts, and configuration 
 
 The toolkit consists of several modular components, the most prominent being:
 
-<div style="margin-left: 2em;">
-
 ## MTUOC-server
 
 A server designed to deploy translation models and handle requests from client applications across multiple protocols. 
@@ -17,7 +15,22 @@ Key features include:
 
 [MTUOC-server on GitHub](https://github.com/mtuoc/MTUOC-server)
 
-</div>
+
+##MTUOC-eval
+
+MTUOC-eval is a standalone desktop application for Machine Translation (MT) evaluation and Quality Estimation (QE). It provides an intuitive graphical interface for benchmarking machine translation models and systems using standard rule-based metrics and modern neural models with local GPU acceleration. The tool implements the following metrics:
+
+* Evaluation with references
+  * BLEU
+  * chrF
+  * TER
+  * Edit Distance
+  * COMET
+  * BertScore
+
+* Evaluation without references (quality estimation):
+  * COMET
+  * SBERT
 
 ---
 
